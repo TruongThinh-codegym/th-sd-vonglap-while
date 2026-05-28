@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>JavaScript Loops</h2>
+    <p id="demo"></p>
+  <script>
+let num = prompt("Enter a number: ");
+
+// Biến lưu tổng
+let total = 0;
+
+// Lặp cho đến khi người dùng nhập -1
+while (num != -1) {
+
+    // Hiển thị giá trị vừa nhập
+    alert("Bạn vừa nhập: " + num);
+
+    // Cộng vào tổng
+    total += Number(num);
+
+    // Nhập tiếp số mới
+    num = prompt("Enter a number: ");
+}
+
+// Hiển thị tổng cuối cùng
+alert("Tổng các số đã nhập là: " + total);
+  </script>
+</body>
+
+</html>
